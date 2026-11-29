@@ -193,6 +193,13 @@
             background-color: var(--primary-color);
         }
 
+        .btn-register-disabled,
+        .btn-register-disabled:hover {
+            background-color: #94a3b8;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
         /* 資訊區塊 */
         .info-box {
             background-color: var(--white);
@@ -407,100 +414,9 @@
         <section>
             <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> 課程列表</h2>
             
-            <div class="quarter-title"><i class="fa-solid fa-calendar-days"></i> 第四季報名課程</div>
+            <div class="quarter-title"><i class="fa-solid fa-calendar-days"></i> 第四季暨 2027 年第一季課程</div>
             <div class="course-grid">
                 
-                <!-- Q4 課程 1 -->
-                <div class="course-card">
-                    <div>
-                        <div class="course-date">
-                            <i class="fa-regular fa-calendar"></i> 10/11（日）
-                        </div>
-                        <div class="course-name">網路中心入門概論</div>
-                        <div class="course-details">
-                            <div class="detail-item"><i class="fa-regular fa-clock"></i> <span>20:00 - 21:00</span></div>
-                            <div class="detail-item"><i class="fa-solid fa-video"></i> <span>ZOOM 線上直播課程</span></div>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="course-price">NT$ 200 / 人</div>
-                        <a href="https://pse.is/9k8tke" target="_blank" class="btn-register">立即報名 <i class="fa-solid fa-chevron-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- Q4 課程 2 -->
-                <div class="course-card">
-                    <div>
-                        <div class="course-date">
-                            <i class="fa-regular fa-calendar"></i> 10/18（日）
-                        </div>
-                        <div class="course-name">網路中心授證101</div>
-                        <div class="course-details">
-                            <div class="detail-item"><i class="fa-regular fa-clock"></i> <span>14:30 - 17:30</span></div>
-                            <div class="detail-item"><i class="fa-solid fa-video"></i> <span>ZOOM 線上直播課程</span></div>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="course-price">NT$ 500 / 人</div>
-                        <a href="https://pse.is/9k8v9w" target="_blank" class="btn-register">立即報名 <i class="fa-solid fa-chevron-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- Q4 課程 3 -->
-                <div class="course-card">
-                    <div>
-                        <div class="course-date">
-                            <i class="fa-regular fa-calendar"></i> 11/01（日）
-                        </div>
-                        <div class="course-name">網路中心入門概論</div>
-                        <div class="course-details">
-                            <div class="detail-item"><i class="fa-regular fa-clock"></i> <span>20:00 - 21:00</span></div>
-                            <div class="detail-item"><i class="fa-solid fa-video"></i> <span>ZOOM 線上直播課程</span></div>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="course-price">NT$ 200 / 人</div>
-                        <a href="https://pse.is/9k8vp4" target="_blank" class="btn-register">立即報名 <i class="fa-solid fa-chevron-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- Q4 課程 4 -->
-                <div class="course-card">
-                    <div>
-                        <div class="course-date">
-                            <i class="fa-regular fa-calendar"></i> 11/28（六）
-                        </div>
-                        <div class="course-name">網路中心入門概論</div>
-                        <div class="course-details">
-                            <div class="detail-item"><i class="fa-regular fa-clock"></i> <span>10:00 - 11:00</span></div>
-                            <div class="detail-item"><i class="fa-solid fa-video"></i> <span>ZOOM 線上直播課程</span></div>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="course-price">NT$ 200 / 人</div>
-                        <a href="https://pse.is/9k8w5r" target="_blank" class="btn-register">立即報名 <i class="fa-solid fa-chevron-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- Q4 課程 5 -->
-                <div class="course-card">
-                    <div>
-                        <div class="course-date">
-                            <i class="fa-regular fa-calendar"></i> 11/29（日）
-                        </div>
-                        <div class="course-name">網路中心授證101</div>
-                        <div class="course-details">
-                            <div class="detail-item"><i class="fa-regular fa-clock"></i> <span>14:30 - 16:30</span></div>
-                            <div class="detail-item"><i class="fa-solid fa-video"></i> <span>ZOOM 線上直播課程</span></div>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="course-price">NT$ 500 / 人</div>
-                        <a href="https://pse.is/9k8wkp" target="_blank" class="btn-register">立即報名 <i class="fa-solid fa-chevron-right"></i></a>
-                    </div>
-                </div>
-
-                <!-- Q4 課程 6 -->
                 <div class="course-card">
                     <div>
                         <div class="course-date">
@@ -515,6 +431,91 @@
                     <div>
                         <div class="course-price">NT$ 800 / 人</div>
                         <a href="https://pse.is/9k8wuh" target="_blank" class="btn-register">立即報名 <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div>
+                        <div class="course-date">
+                            <i class="fa-regular fa-calendar"></i> 1/9（六）
+                        </div>
+                        <div class="course-name">網路中心入門概論</div>
+                        <div class="course-details">
+                            <div class="detail-item"><i class="fa-regular fa-clock"></i> <span>10:00 - 11:00</span></div>
+                            <div class="detail-item"><i class="fa-solid fa-video"></i> <span>ZOOM 線上直播課程</span></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="course-price">NT$ 200 / 人</div>
+                        <span class="btn-register btn-register-disabled" aria-disabled="true">報名連結暫未開放</span>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div>
+                        <div class="course-date">
+                            <i class="fa-regular fa-calendar"></i> 1/10（日）
+                        </div>
+                        <div class="course-name">網路中心授證101</div>
+                        <div class="course-details">
+                            <div class="detail-item"><i class="fa-regular fa-clock"></i> <span>19:00 - 21:00</span></div>
+                            <div class="detail-item"><i class="fa-solid fa-video"></i> <span>ZOOM 線上直播課程</span></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="course-price">NT$ 500 / 人</div>
+                        <span class="btn-register btn-register-disabled" aria-disabled="true">報名連結暫未開放</span>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div>
+                        <div class="course-date">
+                            <i class="fa-regular fa-calendar"></i> 2/13（六）
+                        </div>
+                        <div class="course-name">網路中心入門概論</div>
+                        <div class="course-details">
+                            <div class="detail-item"><i class="fa-regular fa-clock"></i> <span>10:00 - 11:00</span></div>
+                            <div class="detail-item"><i class="fa-solid fa-video"></i> <span>ZOOM 線上直播課程</span></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="course-price">NT$ 200 / 人</div>
+                        <span class="btn-register btn-register-disabled" aria-disabled="true">報名連結暫未開放</span>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div>
+                        <div class="course-date">
+                            <i class="fa-regular fa-calendar"></i> 2/27（六）
+                        </div>
+                        <div class="course-name">網路中心授證101</div>
+                        <div class="course-details">
+                            <div class="detail-item"><i class="fa-regular fa-clock"></i> <span>10:00 - 12:00</span></div>
+                            <div class="detail-item"><i class="fa-solid fa-video"></i> <span>ZOOM 線上直播課程</span></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="course-price">NT$ 500 / 人</div>
+                        <span class="btn-register btn-register-disabled" aria-disabled="true">報名連結暫未開放</span>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div>
+                        <div class="course-date">
+                            <i class="fa-regular fa-calendar"></i> 3/20（六）
+                        </div>
+                        <div class="course-name">網路中心授證201</div>
+                        <div class="course-details">
+                            <div class="detail-item"><i class="fa-regular fa-clock"></i> <span>10:00 - 12:00</span></div>
+                            <div class="detail-item"><i class="fa-solid fa-video"></i> <span>ZOOM 線上直播課程</span></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="course-price">NT$ 800 / 人</div>
+                        <span class="btn-register btn-register-disabled" aria-disabled="true">報名連結暫未開放</span>
                     </div>
                 </div>
 
